@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/**/*.js", "use": "@vercel/node" }
+  ],
+  "rewrites": [
+    { "source": "/api/integrations/mercado-pago/login", "destination": "/api/index.js" },
+    { "source": "/api/integrations/mercado-pago/callback", "destination": "/api/index.js" }
+  ]
+}
